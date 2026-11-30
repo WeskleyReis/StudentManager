@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modal Delete</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+    body {
+      padding: 0;
+      margin: 0;
+    }
+
+    .background_modal {
+      height: 100dvh;
+      background-color: rgba(0, 0, 0, 0.5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .modal {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+
+      font-family: inter;
+
+      background-color: white;
+      border-radius: 12px;
+    }
+
+    .aviso_delete{
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: center;
+      text-align: center;
+    }
+
+    p {
+      margin: 0;
+      padding: 0;
+    }
+    
+    .icon_trash {
+      background-color: rgba(220, 38, 38, 0.1);
+      width: fit-content;
+      padding: 24px;
+      border-radius: 50px;
+    }
+
+    .icon_trash svg {
+      color: #DC2626;
+    }
+
+    .titulo {
+      font-size: 32px;
+      font-weight: 700;
+      color: #172B4D;
+    }
+
+    .subtitulo {
+      font-size: 20px;
+      font-weight: 500;
+      color: rgba(51, 65, 85, 0.75);
+    }
+
+    .card_aluno {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 16px 24px;
+
+      background-color: #F1F5F9;
+      border: 2px solid rgba(0, 0, 0, 0.08);
+      border-radius: 8px;
+    }
+
+    .nome_aluno {
+      font-size: 16px;
+      font-weight: 500;
+      color: #334155;
+    }
+
+    .matricula_aluno {
+      font-size: 14px;
+      color: rgba(51, 65, 85, 0.5);
+    }
+
+    .buttons {
+      display: flex;
+      gap: 24px;
+    }
+
+    .buttons button {
+      border: none;
+      outline: none;
+      border-radius: 8px;
+
+      font-size: 16px;
+      font-weight: 700;
+
+      padding: 16px 24px;
+      width: 100%;
+
+      color: white;
+    }
+
+    .cancelar {
+      background-color: #172B4D;
+    }
+
+    .confirmar {
+      background-color: #DC2626;
+    }
+  </style>
+</head>
+<body>
+  <div class="background_modal">
+    <div class="modal">
+      <div class="aviso_delete">
+        <div class="icon_trash">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trash preview-icon"><path d="M10 11v6"/><path d="M14 11v6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+        </div>
+        <p class="titulo">
+          Excluir aluno?
+        </p>
+        <p class="subtitulo">
+          Tem certeza de que deseja excluir este aluno?
+          <br>
+          Essa ação não poderá ser desfeita.
+        </p>
+      </div>
+      <div class="card_aluno">
+        <p class="nome_aluno">
+          Lucas Gabriel Almeida
+        </p>
+        <p class="matricula_aluno">
+          Matrícula: 20261042
+        </p>
+      </div>
+      <div class="buttons">
+        <button class="cancelar">Cancelar</button>
+        <button class="confirmar">Confirmar</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
